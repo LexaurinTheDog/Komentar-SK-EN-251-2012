@@ -78,6 +78,10 @@ Odseky 25 a 26 zavádzajú zvláštny podtyp zmluvy o dodávke elektriny a zmluv
 
 Odsek 27 zavádza celkom nový zmluvný typ – zmluvu o vyrovnávacom režime na výrobu elektriny z jadrového paliva, ktorá je podrobnejšie rozpracovaná v nasledujúcom § 26a. Ide o kontrakt medzi Slovenskou republikou (zastúpenou ministerstvom, prípadne konajúcou prostredníctvom zúčtovateľa podpory) a oprávneným investorom nového jadrového zdroja, ktorého účelom je zabezpečiť dlhodobú návratnosť investície do výstavby jadrového zariadenia prostredníctvom vyrovnávacej platby. Napokon odsek 28 zveruje podrobnú úpravu náležitostí všetkých vymenovaných zmluvných typov pravidlám trhu (podzákonnému predpisu vydávanému podľa osobitného ustanovenia zákona) a súčasne kogentne vyžaduje, aby všetky tieto zmluvy mali písomnú formu – nedodržanie písomnej formy má za následok absolútnu neplatnosť takéhoto právneho úkonu podľa všeobecných predpisov občianskeho práva.
 
+**Nedoplatok za združenú dodávku.** V bodoch 7 až 9 súd nadviazal na povinnosť odberateľky zaplatiť cenu dodanej elektriny. Skúmal použitý cenník, objem spotreby podľa odpočtov aj započítanie uhradených platieb. Na základe týchto podkladov priznal nedoplatok z dvoch faktúr.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
 ### § 26a
 
 **Doslovné znenie:**

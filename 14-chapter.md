@@ -154,6 +154,14 @@ Odsek 11 ukladá osobám, ktoré plánujú stavebnú alebo inú činnosť v blí
 
 Odsek 14 upravuje osobitný, prísnejší režim pre nízkonapäťové vedenia (do 1 kV vrátane), kde akákoľvek stavebná činnosť, stavebné úpravy, pripojenie stavby do sústavy alebo umiestňovanie iných zariadení v ochrannom pásme alebo na podperných bodoch vyžaduje súhlas prevádzkovateľa sústavy, pričom pri povoľovaných stavbách sa tento súhlas premieta do záväzného stanoviska dotknutého orgánu v stavebnom konaní. Odsek 15 potom rieši dôsledky porušenia tejto povinnosti – ak niekto zriadi stavbu, výsadbu alebo vykoná činnosť v ochrannom pásme bez súhlasu, je povinný ju na vlastné náklady odstrániť, a ak sa páchateľ nezistí alebo neuposlúchne opakovanú výzvu, môže odstránenie vykonať sám prevádzkovateľ sústavy s právom na náhradu vynaložených nákladov voči vlastníkovi alebo osobe, ktorá protiprávny stav spôsobila. Ide o účinný sanačný mechanizmus, ktorý prevádzkovateľovi umožňuje aktívne chrániť bezpečnosť svojej sústavy aj bez nutnosti dlhotrvajúceho súdneho sporu. Odsek 16 napokon dopĺňa osobitný zákaz výsadby vysokých porastov vo vzdialenosti do 2 m od vodiča vzdušného vedenia do 1 kV, čím uzatvára komplexný systém ochrany elektroenergetickej infraštruktúry pred rizikami spôsobenými vegetáciou, stavebnou činnosťou a inou ľudskou činnosťou v jej bezprostrednom okolí.
 
+**Stav porastu pred výrubom.** Krajský súd pri skúmaní obrany založenej na ohrození vedenia a bezpečnosti ľudí rozlíšil stav pred zásahom od stavu po ňom. Fotografie vyrezaných pňov neumožňovali overiť pôvodný stav porastu. Tvrdenie obžalovaného o nebezpečenstve preto nepovažoval za vyvrátené.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 13. 9. 2017, [7To/55/2017](https://obcan.justice.sk/content/public/item/5127a453-7891-4a5d-a56a-82e6c8104c05), ECLI:SK:KSKE:2017:7615010722.1.*
+
+**Určenie hraníc zásahu pri vedení.** Pri oslobodení pracovníka krajský súd prijal obhajobu, podľa ktorej vymeranie ochranného pásma nebolo jeho úlohou. Pracovníci na mieste rozhodli aj o zásahu mimo pásma a nepotvrdili pokyn v takom rozsahu. Záver o zavinení konkrétnej osoby nemožno rozšíriť na povolenie výrubu mimo pásma.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 4. 7. 2018, [7To/58/2018](https://obcan.justice.sk/content/public/item/461735b5-edcc-4331-a6a9-315a47dd8bb9), ECLI:SK:KSKE:2018:7615010722.2.*
+
 ### § 44
 
 **Doslovné znenie:**
