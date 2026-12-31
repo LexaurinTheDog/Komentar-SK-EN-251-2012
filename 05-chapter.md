@@ -134,6 +134,10 @@ Odsek 17 chráni odberateľa, ktorý odstúpi od zmluvy, pred povinnosťou plati
 
 Odsek 19 rozširuje pôsobnosť celého § 17 aj na zmluvy o dodávke, ktoré na rozdiel od zmluvy o združenej dodávke nezahŕňajú aj zabezpečenie prístupu k sústave alebo sieti, čím sa zabezpečuje jednotná úroveň ochrany bez ohľadu na zvolený zmluvný model. Odsek 20 ukladá dodávateľom pôsobiacim mimo cenovej regulácie povinnosť zverejňovať a pravidelne aktualizovať cenník na nadchádzajúci kalendárny rok, čo zvyšuje predvídateľnosť vývoja cien na neregulovanom segmente trhu. Napokon odsek 21 výslovne potvrdzuje, že práva koncového odberateľa podľa § 17 zostávajú nedotknuté aj vtedy, keď tento odberateľ súčasne vystupuje ako aktívny odberateľ – teda keď si sám vyrába, uskladňuje alebo zdieľa elektrinu; status aktívneho odberateľa tak nesmie byť dôvodom na obmedzenie štandardnej odberateľskej ochrany.
 
+**Zmena podmienok dodávky do domácnosti.** Pri hodnotení námietky neprijateľnosti súd v bode 6 spojil osobitnú ochranu odberateľa s možnosťou oboznámiť sa so zmenami a prehodnotiť ďalšie trvanie zmluvy. Zohľadnil aj to, že cenu ovplyvňoval postup jej určovania v regulovanom odvetví.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
 ### § 17a
 
 **Doslovné znenie:**

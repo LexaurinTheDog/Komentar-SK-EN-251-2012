@@ -174,6 +174,10 @@ Odseky 13 až 15 upravujú osobitný mechanizmus zániku oprávnení a povinnost
 
 Napokon odsek 16 stanovuje všeobecné povinnosti držiteľa povolenia voči orgánom štátnej správy a voči trhu — poskytovanie informácií ministerstvu, umožnenie kontrolného vstupu, zabezpečenie odbornej spôsobilosti pracovníkov a technickej kvality zariadení (vrátane špecifických technických pravidiel pre plyn), oznamovaciu povinnosť voči úradu pri začatí, zmene a ukončení činnosti, ako aj povinnosť poskytovať prevádzkovateľom prenosovej sústavy, prepravnej siete a vodíkovej prepravnej siete súčinnosť pri príprave plánov rozvoja sústavy či siete. Odsek 17 potom bližšie špecifikuje okamih vzniku stavebného oprávnenia podľa odseku 1 písm. f) vo väzbe na rôzne formy stavebného povolenia (rozhodnutie o stavebnom zámere, ohlásenie, prípadne bez povoľovania) a rieši aj situáciu, keď stavebníkom nie je sám držiteľ povolenia, ale iná osoba konajúca v jeho prospech na základe zmluvy — v takom prípade oprávnenie napriek tomu vzniká priamo držiteľovi povolenia, ak sa stane vlastníkom stavby.
 
+**Doručenie výzvy pred zásahom do porastu.** Pri výrube z 1. júla 2014 krajský súd poukázal na podmienku predchádzajúcej výzvy vlastníkovi podľa odseku 1 písm. b) a na lehotu najmenej 15 dní pred plánovaným začatím činnosti. Zo spisu nebolo zrejmé, či distribučná spoločnosť výzvu doručila. Pri vrátení veci žiadal túto otázku preskúmať.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 13. 9. 2017, [7To/55/2017](https://obcan.justice.sk/content/public/item/5127a453-7891-4a5d-a56a-82e6c8104c05), ECLI:SK:KSKE:2017:7615010722.1.*
+
 ### § 11a
 
 **Doslovné znenie:**
